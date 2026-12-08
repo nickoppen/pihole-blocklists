@@ -1,0 +1,10 @@
+
+#Related Domains for: vpnSuper
+0.0.0.0 vpnsuper.com
+0.0.0.0 sub1.vpnsuper.com
+0.0.0.0 sub2.vpnsuper.com
+0.0.0.0 sub3.vpnsuper.com
+0.0.0.0 sub4.vpnsuper.com
+0.0.0.0 sub4.vpnsuper.com
+# vpnsuper.com: download limit reached
+
