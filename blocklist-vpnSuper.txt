@@ -1,10 +1,46 @@
 
 #Related Domains for: vpnSuper
 0.0.0.0 vpnsuper.com
-0.0.0.0 sub1.vpnsuper.com
-0.0.0.0 sub2.vpnsuper.com
-0.0.0.0 sub3.vpnsuper.com
-0.0.0.0 sub4.vpnsuper.com
-0.0.0.0 sub4.vpnsuper.com
-# vpnsuper.com: download limit reached
-
+0.0.0.0 media.vpnsuper.com
+0.0.0.0 webdisk.vpnsuper.com
+0.0.0.0 mail.vpnsuper.com
+0.0.0.0 qa3.vpnsuper.com
+0.0.0.0 qa2.vpnsuper.com
+0.0.0.0 devhasura2.vpnsuper.com
+0.0.0.0 links.vpnsuper.com
+0.0.0.0 superblueapp.vpnsuper.com
+0.0.0.0 qa2account.vpnsuper.com
+0.0.0.0 www.vpnsuper.com
+0.0.0.0 qa.vpnsuper.com
+0.0.0.0 url3838.vpnsuper.com
+0.0.0.0 qa.hasura.vpnsuper.com
+0.0.0.0 qa1.vpnsuper.com
+0.0.0.0 chat-api.vpnsuper.com
+0.0.0.0 hasura.vpnsuper.com
+0.0.0.0 qahasura.vpnsuper.com
+0.0.0.0 chat-qa.vpnsuper.com
+0.0.0.0 devhasura.vpnsuper.com
+0.0.0.0 prod.vpnsuper.com
+0.0.0.0 qaaccount.vpnsuper.com
+0.0.0.0 qahasura2.vpnsuper.com
+0.0.0.0 app.vpnsuper.com
+0.0.0.0 support.vpnsuper.com
+0.0.0.0 stripewebhook.vpnsuper.com
+0.0.0.0 media-qa.vpnsuper.com
+0.0.0.0 account.vpnsuper.com
+0.0.0.0 chat.vpnsuper.com
+0.0.0.0 checkout.vpnsuper.com
+0.0.0.0 go.vpnsuper.com
+0.0.0.0 qa5.vpnsuper.com
+0.0.0.0 dl.vpnsuper.com
+0.0.0.0 cpanel.vpnsuper.com
+0.0.0.0 download.vpnsuper.com
+0.0.0.0 survey.vpnsuper.com
+0.0.0.0 dev.vpnsuper.com
+0.0.0.0 support-bundle.vpnsuper.com
+0.0.0.0 o2.ptr9134.vpnsuper.com
+0.0.0.0 qastripewebhook.vpnsuper.com
+0.0.0.0 devaccount.vpnsuper.com
+0.0.0.0 webmail.vpnsuper.com
+0.0.0.0 qa8.vpnsuper.com
+0.0.0.0 qa3account.vpnsuper.com
